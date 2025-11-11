@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Eric's Boutique</title>
+<link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+<header>
+    <div class="logo"><a href="index.html">Eric's Boutique</a></div>
+</header>
+
+<main class="checkout-main">
+    <div class="checkout-form">
+        <h2>Payment Details</h2>
+        <form id="paymentForm">
+            <label>Payment Method</label>
+            <select id="paymentMethod" required>
+                <option value="">Select a method</option>
+                <option value="card">Card</option>
+                <option value="mobile">Mobile Money</option>
+            </select>
+
+            <!-- Card Payment -->
+            <div id="cardFields" class="payment-fields" style="display:none;">
+                <label for="cardName">Name on Card</label>
+                <input type="text" id="cardName">
+
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+
+                <label for="expiry">Expiry Date</label>
+                <input type="text" id="expiry" placeholder="MM/YY">
+
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" placeholder="123">
+            </div>
+
+            <!-- Mobile Money -->
+            <div id="mobileFields" class="payment-fields" style="display:none;">
+                <label for="mobileNumber">Mobile Money Number</label>
+                <input type="text" id="mobileNumber" placeholder="0244xxxxxx">
+
+                <label for="provider">Provider</label>
+                <select id="provider">
+                    <option value="">Select Provider</option>
+                    <option value="mtn">MTN</option>
+                    <option value="vodafone">Vodafone</option>
+                    <option value="airtel">AirtelTigo</option>
+                </select>
+            </div>
+
+            <button type="submit">Pay Now</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Eric's Boutique. All rights reserved.</p>
+</footer>
+
+<script src="checkout.js"></script>
+</body>
+</html>

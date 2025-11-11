@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - Eric's Boutique</title>
+    <link rel="stylesheet" href="account.css">
+</head>
+<body class="protected">
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <a href="index.html">Eric's Boutique</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Account Section -->
+    <main class="account-main">
+        <section class="account-info">
+            <h2>Welcome, <span id="accountName">Guest</span>!</h2>
+
+            <div class="account-details">
+                <p><strong>Email:</strong> <span id="accountEmail">N/A</span></p>
+                <p><strong>Username:</strong> <span id="accountUsername">N/A</span></p>
+            </div>
+
+            <div class="account-actions">
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Eric's Boutique. All rights reserved.</p>
+    </footer>
+
+    <script src="auth.js"></script>
+</body>
+</html>
