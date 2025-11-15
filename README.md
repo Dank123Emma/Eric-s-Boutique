@@ -126,7 +126,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 👨‍💻 Authors
 **Emmanuel Junior Dankwah** & **Lawrence Nii Armah**  
-📧 Contact: [dankwahjuniore@gmail.com](mailto:dankwahjuniore@gmail.com)
+📧 Contact: [dankwahjuniore@gmail.com](mailto:dankwahjuniore@gmail.com) & [niiarmarhlawrence3@gmail.com](mailto:niiarmarhlawrence3@gmail.com) 
 
 ---
 
